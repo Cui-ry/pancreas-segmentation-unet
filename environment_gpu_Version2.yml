@@ -1,0 +1,27 @@
+name: pancreas-segmentation
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch::pytorch
+  - pytorch::pytorch-cuda=11.8
+  - pytorch::torchvision
+  - pytorch::torchaudio
+  - nibabel
+  - pydicom
+  - opencv
+  - scikit-image
+  - scipy
+  - numpy
+  - pandas
+  - matplotlib
+  - pillow
+  - tqdm
+  - jupyter
+  - pip
+  - pip:
+    - pydensecrf
+    - tensorboard
+    - pywavelets
